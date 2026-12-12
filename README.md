@@ -1,4 +1,4 @@
-# Offline překladač (Android, Kotlin, Jetpack Compose)
+# MaBri – offline překladač (Android, Kotlin, Jetpack Compose)
 
 ## 📲 Stažení
 

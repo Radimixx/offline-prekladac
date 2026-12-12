@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Offline překladač</string>
+    <string name="app_name">MaBri</string>
 
     <!-- Navigace -->
     <string name="nav_translator">Překladač</string>

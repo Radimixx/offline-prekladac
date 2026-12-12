@@ -40,9 +40,9 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.0.${{ github.run_number }}
-          name: Offline překladač 1.0.${{ github.run_number }}
+          name: MaBri 1.0.${{ github.run_number }}
           body: |
-            Instalační APK offline překladače pro Android 8.0+.
+            Instalační APK aplikace MaBri (offline překladač) pro Android 8.0+.
             Stáhněte `OfflinePrekladac.apk`, otevřete ho v telefonu a povolte instalaci z neznámých zdrojů.
           files: OfflinePrekladac.apk
           make_latest: true
