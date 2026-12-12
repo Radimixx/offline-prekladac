@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Offline překladač</string>
+
+    <!-- Navigace -->
+    <string name="nav_translator">Překladač</string>
+    <string name="nav_history">Historie</string>
+    <string name="nav_models">Jazyky</string>
+
+    <!-- Překladač -->
+    <string name="input_placeholder">Zadejte nebo vložte text…</string>
+    <string name="output_placeholder">Překlad se zobrazí zde</string>
+    <string name="source_language">Zdrojový jazyk</string>
+    <string name="target_language">Cílový jazyk</string>
+    <string name="char_counter">%1$d / %2$d</string>
+    <string name="offline_ready_hint">Překlad probíhá přímo v telefonu – bez internetu.</string>
+
+    <!-- Popisky pro čtečky obrazovky -->
+    <string name="cd_swap">Prohodit jazyky</string>
+    <string name="cd_clear">Smazat text</string>
+    <string name="cd_paste">Vložit ze schránky</string>
+    <string name="cd_copy">Kopírovat překlad</string>
+    <string name="cd_speak">Přečíst nahlas</string>
+    <string name="cd_stop_speaking">Zastavit čtení</string>
+    <string name="cd_favorite_add">Přidat do oblíbených</string>
+    <string name="cd_favorite_remove">Odebrat z oblíbených</string>
+    <string name="cd_delete">Smazat</string>
+    <string name="cd_downloaded">Staženo</string>
+    <string name="cd_not_downloaded">Nestaženo</string>
+    <string name="cd_selected">Vybráno</string>
+
+    <!-- Zprávy -->
+    <string name="msg_copied">Zkopírováno do schránky</string>
+    <string name="msg_clipboard_empty">Schránka je prázdná</string>
+    <string name="msg_no_internet">Žádné připojení k internetu. Pro stažení balíčku se připojte k síti.</string>
+    <string name="msg_model_downloaded">Balíček „%1$s“ je stažen – překlad funguje offline</string>
+    <string name="msg_model_download_failed">Stažení balíčku „%1$s“ selhalo: %2$s</string>
+    <string name="msg_model_deleted">Balíček „%1$s“ byl smazán</string>
+    <string name="msg_model_delete_failed">Smazání balíčku „%1$s“ selhalo: %2$s</string>
+    <string name="msg_added_favorite">Přidáno do frázovníku</string>
+    <string name="msg_removed_favorite">Odebráno z frázovníku</string>
+    <string name="msg_unknown_error">neznámá chyba</string>
+    <string name="error_translation">Překlad se nezdařil: %1$s</string>
+
+    <!-- Hlasový výstup -->
+    <string name="tts_not_ready">Hlasový výstup se ještě připravuje, zkuste to za chvíli</string>
+    <string name="tts_language_missing">Pro jazyk „%1$s“ chybí hlasová data. Stáhněte je v Nastavení › Převod textu na řeč.</string>
+    <string name="tts_language_not_supported">Hlasový výstup nepodporuje jazyk „%1$s“</string>
+    <string name="tts_error">Text se nepodařilo přečíst</string>
+
+    <!-- Chybějící balíčky -->
+    <string name="missing_models_title">Chybí offline jazykový balíček</string>
+    <string name="missing_models_text">Pro překlad je potřeba stáhnout: %1$s. Stačí to udělat jednou – potom překlad funguje bez internetu.</string>
+    <string name="download_now">Stáhnout nyní</string>
+    <string name="downloading">Stahuje se…</string>
+
+    <!-- Stavy modelů -->
+    <string name="status_downloaded">Staženo (offline připraveno)</string>
+    <string name="status_not_downloaded">Nestaženo</string>
+    <string name="status_downloading">Stahuje se…</string>
+
+    <!-- Výběr jazyka -->
+    <string name="picker_search">Hledat jazyk</string>
+    <string name="picker_main_languages">Hlavní jazyky</string>
+    <string name="picker_other_languages">Další jazyky</string>
+    <string name="picker_no_results">Žádný jazyk neodpovídá hledání</string>
+
+    <!-- Správce balíčků -->
+    <string name="models_title">Jazykové balíčky</string>
+    <string name="models_info">Staženo %1$d z %2$d jazyků</string>
+    <string name="models_info_detail">Stažené balíčky umožňují překládat zcela bez internetu. Jeden balíček má přibližně 30 MB.</string>
+    <string name="models_section_downloaded">Stažené</string>
+    <string name="models_section_available">K dispozici ke stažení</string>
+    <string name="models_download">Stáhnout</string>
+    <string name="models_refresh">Obnovit</string>
+    <string name="delete_model_title">Smazat balíček?</string>
+    <string name="delete_model_text">Balíček „%1$s“ bude odstraněn ze zařízení. Překlad z tohoto jazyka a do něj nebude bez opětovného stažení fungovat.</string>
+    <string name="delete">Smazat</string>
+    <string name="cancel">Zrušit</string>
+
+    <!-- Mobilní data -->
+    <string name="cellular_title">Stahování přes mobilní data</string>
+    <string name="cellular_text">Nejste připojeni k Wi-Fi. Stažení balíčku (%1$s, přibližně 30 MB každý) může čerpat mobilní data. Chcete pokračovat?</string>
+    <string name="cellular_confirm">Stáhnout přes data</string>
+
+    <!-- Historie -->
+    <string name="history_title">Historie a frázovník</string>
+    <string name="history_tab_all">Historie</string>
+    <string name="history_tab_favorites">Oblíbené</string>
+    <string name="history_empty">Zatím žádné překlady. Přeložené texty se zde automaticky uloží.</string>
+    <string name="favorites_empty">Frázovník je prázdný. Označte překlad hvězdičkou a uloží se sem.</string>
+    <string name="history_clear">Vymazat historii</string>
+    <string name="history_clear_title">Vymazat historii?</string>
+    <string name="history_clear_text">Smažou se všechny překlady kromě oblíbených (frázovníku).</string>
+    <string name="history_clear_confirm">Vymazat</string>
+    <string name="language_direction">%1$s → %2$s</string>
+</resources>

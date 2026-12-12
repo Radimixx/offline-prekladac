@@ -1,0 +1,48 @@
+name: Sestavit APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Gradle 8.9
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Pevný podpisový klíč (aby šly aktualizace instalovat přes starou verzi)
+        run: |
+          mkdir -p ~/.android
+          base64 -d ci/debug.keystore.b64 > ~/.android/debug.keystore
+
+      - name: Sestavení release APK
+        run: gradle assembleRelease --no-daemon --stacktrace
+
+      - name: Přejmenování APK
+        run: cp app/build/outputs/apk/release/app-release.apk OfflinePrekladac.apk
+
+      - name: Zveřejnění v Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: Offline překladač 1.0.${{ github.run_number }}
+          body: |
+            Instalační APK offline překladače pro Android 8.0+.
+            Stáhněte `OfflinePrekladac.apk`, otevřete ho v telefonu a povolte instalaci z neznámých zdrojů.
+          files: OfflinePrekladac.apk
+          make_latest: true
